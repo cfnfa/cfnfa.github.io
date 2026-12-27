@@ -1,0 +1,154 @@
+cv:
+  name: Clara Fuertes
+  label: Biomedical Engineer
+  email: clarafn@hotmail.es
+  location: Spain / Switzerland
+  image: /assets/img/prof_pic.jpg
+  summary: Biomedical engineer focused on medical AI, federated learning, medical imaging, and privacy-aware healthcare technology.
+
+  social_networks:
+    - network: GitHub
+      username: cfnfa
+    - network: Google Scholar
+      username: PS_CX0AAAAAJ
+    - network: ORCID
+      username: 0009-0003-2277-4090
+
+  sections:
+    Education:
+      - institution: Universidad Politécnica de Madrid
+        location: Madrid, Spain
+        area: Biomedical Engineering
+        studyType: M.S.
+        start_date: 2024
+        end_date: 2026
+        score: "9.23/10"
+        highlights:
+          - Thesis: 9.5/10
+
+      - institution: Universidad Politécnica de Madrid
+        location: Madrid, Spain
+        area: Biomedical Engineering, specialization in Signal and Imaging
+        studyType: B.S.
+        start_date: 2019
+        end_date: 2024
+        score: "7.03/10"
+        highlights:
+          - Thesis: 10/10
+          - Erasmus exchange year at Eindhoven University of Technology, Netherlands (2023-2024)
+
+      - institution: Madrid Regional Government
+        location: Madrid, Spain
+        area: Excellence Baccalaureate track
+        studyType: High School
+        end_date: 2020
+        highlights:
+          - Top 100 scores in the Spanish university access exam (EvAU)
+
+    Experience:
+      - company: GMV
+        position: R&D Intern, Advanced Health Technologies
+        location: Madrid, Spain
+        start_date: 2026-04
+        end_date: 2026-10
+        summary: Prepared ultrasound imaging datasets for computer vision models used in real-time diagnostic assistance.
+        highlights:
+          - Defined segmentation and data-quality protocols with radiologists at La Paz University Hospital.
+          - Evaluated model performance and reported progress within an Agile R&D team.
+
+      - company: Siemens Healthineers
+        position: Business Development Intern
+        location: Madrid, Spain
+        start_date: 2024-09
+        end_date: 2025-09
+        summary: Supported digital health and medical technology projects for healthcare providers.
+        highlights:
+          - Managed reporting across 12 projects, many focused on stroke care.
+          - Automated KPI reporting with Power BI dashboards and prepared executive presentations.
+
+    Projects:
+      - name: Federated learning for glucose prediction in Type 1 Diabetes
+        summary: Built and evaluated LSTM models and a privacy-preserving federated learning platform with Flower.
+        highlights:
+          - Led to two publications and a Best Student Paper Award at IEEE CBMS 2025.
+
+      - name: HandVision
+        summary: Designed, built, and programmed an Arduino-based vibrotactile sensory-substitution device with a custom Android app.
+        highlights:
+          - Recognized with three national research and innovation awards.
+
+    Skills:
+      - name: Machine learning and deep learning
+        level: Advanced
+        icon: fa-solid fa-brain
+        keywords: "Predictive modelling, time-series forecasting, computer vision, scikit-learn, XGBoost, SHAP, TensorFlow, Keras, federated learning"
+
+      - name: Programming and data
+        level: Advanced
+        icon: fa-solid fa-code
+        keywords: "Python, NumPy, pandas, SQL, R, MATLAB, Java, MongoDB, Git, Jupyter, Power BI"
+
+      - name: Hardware and prototyping
+        level: Advanced
+        icon: fa-solid fa-microchip
+        keywords: "Arduino, sensors, actuators, 3D design and printing, Android app development"
+
+    Languages:
+      - name: Spanish
+        summary: Native speaker
+      - name: English
+        summary: C1/C2
+      - name: German
+        summary: B1
+      - name: French
+        summary: A2
+
+    Awards:
+      - title: Best Student Paper Award
+        authors:
+          - IEEE CBMS
+        date: 2025
+        awarder: 38th IEEE International Symposium on Computer-Based Medical Systems
+
+      - title: First Prize, XXXII Young Researchers Contest
+        authors:
+          - Spanish Government / FENIN
+        date: 2021
+        awarder: Spanish Government / FENIN
+
+      - title: Female Scientists and Innovators Distinction
+        authors:
+          - Spanish Ministry of Science and Innovation
+        date: 2021
+        awarder: Spanish Ministry of Science and Innovation
+
+      - title: Academic Excellence Scholarship
+        authors:
+          - Madrid Regional Government
+        date: 2021
+        awarder: Madrid Regional Government
+
+    Publications:
+      - title: Implementation of a Federated Learning Platform for Glucose Prediction in Type 1 Diabetes
+        authors:
+          - Clara Fuertes
+          - C. Gallardo
+          - D. Subias
+          - M. E. Hernando
+          - M. Rigla
+          - G. García-Sáez
+        publisher: 2025 IEEE 38th International Symposium on Computer-Based Medical Systems
+        releaseDate: 2025-06-18
+        url: https://ieeexplore.ieee.org/document/11058766
+
+      - title: A Personalized Hybrid Federated Learning Framework for Glucose Prediction in Type 1 Diabetes
+        authors:
+          - C. Gallardo-García
+          - Clara Fuertes
+          - M. E. Hernando
+          - D. Subías
+          - M. Rigla
+          - G. García-Sáez
+        publisher: Artificial Intelligence in Medicine
+        releaseDate: 2027
+        url: https://www.sciencedirect.com/science/article/pii/S0933365726002137
