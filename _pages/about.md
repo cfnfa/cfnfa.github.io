@@ -2,7 +2,7 @@
 layout: about
 title: About me
 permalink: /
-subtitle: Biomedical Engineer | Medical AI 
+subtitle: Biomedical Engineer | Medical AI
 
 profile:
   align: right
